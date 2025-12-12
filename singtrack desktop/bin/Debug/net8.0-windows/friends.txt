@@ -1,0 +1,29 @@
+hajj:fawzii
+fawzii:hajj
+hajj:sultan
+jawan:hajj
+hajj:jawan
+fawzii:fawzi
+jawan:fawzii
+fawzii:jawan
+hesni:jawan
+hesni:hajj
+hajj:hesni
+ركان:hajj
+hajj:ركان
+ali asaad:hajj
+fawzi:fawzii
+harb:hajj
+hajj:fawzi
+mayss:hajj
+nada:lyn0
+lyn0:nada
+nada:hajj
+lyn0:hajj
+hajj:abd
+abd:jawan
+abd:hajj
+hajj:ali ismail
+ali ismail:hajj
+mayar:hajj
+mayar:mayss

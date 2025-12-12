@@ -1,0 +1,3 @@
+{"DeviceId":"TP1A.220624.014","Latitude":34.5338032,"Longitude":36.2072369,"Timestamp":1756919358671,"NetworkType":"WiFi","Rssi":-75,"Rsrp":0,"Rsrq":0,"Snr":0,"OperatorName":"alfa","MobileCountryCode":"415","MobileNetworkCode":"03","CellId":-1,"LocationAreaCode":0,"TrackingAreaCode":0,"BandInfo":null,"Accuracy":15}
+{"DeviceId":"TP1A.220624.014","Latitude":34.5338032,"Longitude":36.2072369,"Timestamp":1756919363834,"NetworkType":"WiFi","Rssi":-75,"Rsrp":0,"Rsrq":0,"Snr":0,"OperatorName":"alfa","MobileCountryCode":"415","MobileNetworkCode":"03","CellId":-1,"LocationAreaCode":0,"TrackingAreaCode":0,"BandInfo":null,"Accuracy":15}
+

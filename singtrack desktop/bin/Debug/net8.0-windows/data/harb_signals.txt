@@ -1,0 +1,1 @@
+{"DeviceId":"UP1A.231005.007","Latitude":34.5445148,"Longitude":36.151467,"Timestamp":1759485652446,"NetworkType":"WiFi","Rssi":-103,"Rsrp":0,"Rsrq":0,"Snr":0,"OperatorName":"alfa","MobileCountryCode":"415","MobileNetworkCode":"01","CellId":-1,"LocationAreaCode":0,"TrackingAreaCode":0,"BandInfo":null,"Accuracy":15}
